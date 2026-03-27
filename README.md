@@ -35,7 +35,6 @@ Servidor **concurrente**: por cada cliente aceptado crea un nuevo `Thread` que e
 | Java JDK    | 8             |
 | javac / java | incluidos en JDK |
 
-> Para compilar el reporte se requiere una distribución de **LaTeX** (p. ej. TeX Live o MiKTeX).
 
 ---
 
@@ -89,20 +88,10 @@ Cliente                        Servidor
 
 ---
 
-## Reporte LaTeX
-
-El archivo `mensajes.tex` contiene la documentación completa de la práctica. Para compilarlo:
-
-```bash
-pdflatex mensajes.tex
-pdflatex mensajes.tex   # segunda pasada para tabla de contenidos
-```
-
----
 
 ## Autor
 
-**José Luis Quiroz Fabián**
+**Dr. José Luis Quiroz Fabián**
 
 ---
 
